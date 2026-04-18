@@ -1,0 +1,23 @@
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+header {
+  padding: 30px;
+  background: #111;
+}
+
+h1 {
+  color: purple;
+}
+
+button {
+  background: purple;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
